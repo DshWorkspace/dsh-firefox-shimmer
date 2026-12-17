@@ -1,6 +1,7 @@
 {
   "name": "dsh-firefox-shimmer",
   "version": "0.1.2",
+  "icon": "./assets/firefox-shimmer-icon.svg",
   "description": "修复 DeepSeek Harness Web 在 Firefox 中的文字扫光重影",
   "type": "module",
   "engines": {
@@ -13,6 +14,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "assets/firefox-shimmer-icon.svg",
     "src/host.js",
     "dist/client.js",
     "cordis.patch.yml",
